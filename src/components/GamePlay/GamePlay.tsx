@@ -206,19 +206,7 @@ function GamePlay(){
                 <RestartAltIcon sx={{fontSize:"40px", fontWeight:"500"}}/>
             </button>
             <RestartPopUp isOpen={isRestartOpen} onClose={closeRestart} onRestart={yesRestart}/>
-            {/* <button className="GamePlay-restart-button" onClick={openSettings}> 
-                <SettingsIcon sx={{fontSize:"40px", fontWeight:"500"}}/>
-            </button>
-            <SettingsPage
-        isOpen={isSettings}
-        onClose={closeSettings}
-        onMax={handleMax}
-        onAmount={handleAmount}
-        onUser={handleUser}
-        am={amountToSet}
-        user={userToSet}
-        max={maxToSet}
-      /> */}
+           
             </div>
             <p className="GamePlay-matches" style={{color:"#000000", fontStyle:"italic", fontWeight:"700"}}>THE GAME</p>
 
